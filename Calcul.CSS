@@ -1,0 +1,79 @@
+
+body {
+  background: linear-gradient(135deg, #f4b0e1, #a6c1ee);
+  font-family: 'Segoe UI', sans-serif;
+}
+p{ 
+  color: #6a1b4d;
+  font-size:30pX;
+  font-family:Great Vibes; 
+   letter-spacing: 10px;
+}
+/* titre */
+#titre{
+  font-family:Great Vibes; 
+  font-size: 60px;
+  color: #720d43;
+  letter-spacing: 10px;
+  text-shadow: 3px 3px 6px rgba(111, 59, 160, 0.2);
+}
+
+/* table calculatrice */
+table {
+  background:#edcff4;
+  border-radius: 25px;
+  padding: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* écran */
+textarea {
+  width: 96%;
+  font-size: 22px;
+  padding: 15px;
+  border-radius: 15px;
+  border: 2px solid #000;
+  background-color: #f9e1e8;
+  color: #f31d7a;
+  text-align: right;
+  box-shadow: inset 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* boutons */
+button {
+  width: 70px;
+  height: 55px;
+  font-size: 17px;
+  font-weight: bold;
+  border-radius: 15px;
+  border: 2px solid black;
+  background: linear-gradient(145deg, #f08ea2, #fad0c4);
+  color: #6a1b4d;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* hover effect */
+button:hover {
+  transform: scale(1.08);
+  background: linear-gradient(145deg, #f48fb1, #f06292);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* boutons = */
+button:active {
+  transform: scale(0.95);
+}
+
+/* égal */
+button[onclick="calculer()"] {
+  background: linear-gradient(145deg, #c474d2, #ba68c8);
+  color: white;
+}
+
+/* C et AC */
+button[onclick="effacer()"],
+button[onclick="ac()"] {
+  background: linear-gradient(145deg, #3f3cca, #e88989);
+  color: white;
+}

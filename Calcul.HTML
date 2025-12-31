@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice</title>
+     <link rel="stylesheet" href="Calcul.CSS">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <center>
+
+
+ <br><br> <caption><b ID="titre">Calculatrice Scientifique</b></caption>
+  <br><br>
+<table  cellspacing="5" width="650">
+
+  <tr>
+    <th colspan="7">
+      <textarea id="M" rows="6" cols="90" readonly></textarea>
+    </th>
+  </tr>
+  
+
+   <!-- Scientific operations  -->
+    <tr>
+    <th><button onclick="log10()">log</button></th>
+    <th><button onclick="ajouter(Math.E)">e</button></th>
+    <th><button onclick="ac()">AC</button></th> <th><button onclick="effacer()">C</button></th>       
+    
+</tr>
+   <tr>
+  <th><button onclick="puissance()">xⁿ</button></th>
+  <th><button onclick="pourcentage()">%</button></th>
+  <th><button onclick="factorielle()">x!</button></th>  <th><button onclick="ajouter('7')">7</button></th>  <th><button onclick="ajouter('8')">8</button></th> <th><button onclick="ajouter('9')">9</button></th> <th><button onclick="ajouter('/')">÷</button></th>
+  
+</tr>
+
+  <tr>                                                 
+    <th><button onclick="racine()">√</button></th>      
+    <th><button onclick="pi()">π</button></th>          
+    <th><button onclick="ln()">ln</button></th>       <th><button onclick="ajouter('4')">4</button></th>  <th><button onclick="ajouter('5')">5</button></th>   <th><button onclick="ajouter('6')">6</button></th>   <th><button onclick="ajouter('*')">×</button></th>            
+    
+  </tr>                                                  
+
+  <tr>
+    <th><button onclick="ajouter('(')">(</button></th>
+    <th><button onclick="ajouter(')')">)</button></th>
+    <th><button onclick="carre()">x²</button></th>     <th><button onclick="ajouter('1')">1</button></th>   <th><button onclick="ajouter('2')">2</button></th>    <th><button onclick="ajouter('3')">3</button></th>   <th><button onclick="ajouter('-')">-</button></th>
+    
+  </tr>
+
+  <tr>
+    <th><button onclick="sin()">sin</button></th>
+    <th><button onclick="cos()">cos</button></th>
+    <th><button onclick="tan()">tan</button></th>     <th><button onclick="ajouter('0')">0</button></th>  <th><button onclick="ajouter('.')">.</button></th> <th><button onclick="calculer()">=</button></th>   <th><button onclick="ajouter('+')">+</button></th>     
+   
+  </tr>
+
+</table>
+<P>By Mimi</P>
+<script src="Calcul.JS"></script>
+</center>
+</body>
+</html>
+  
+
+  
+
+
+
